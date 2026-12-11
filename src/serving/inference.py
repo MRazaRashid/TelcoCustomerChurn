@@ -124,7 +124,6 @@ def predict(input_dict: dict) -> str:
         )
 
     # Generate prediction
-    preds = model.predict(df_enc)
     try:
         preds = model.predict(df_enc)
         
