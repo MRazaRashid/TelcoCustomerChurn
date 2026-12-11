@@ -1,5 +1,7 @@
 # Telco Customer Churn Prediction | End-to-End MLOps Project
 
+[![CI/CD Pipeline](https://github.com/MRazaRashid/TelcoCustomerChurn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MRazaRashid/TelcoCustomerChurn/actions/workflows/ci.yml)
+
 An end-to-end machine learning application that predicts whether a telecom customer is likely to churn, using **XGBoost, MLflow, FastAPI, Gradio, Docker, and GitHub Actions**.
 
 The project demonstrates a machine learning workflow from exploratory data analysis and model training through model serving, containerization, automated testing, and continuous integration and delivery (CI/CD).
